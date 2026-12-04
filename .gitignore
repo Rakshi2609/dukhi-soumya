@@ -12,4 +12,7 @@ package-lock.json
 frontend/node_modules/
 backend/venv/
 backend/__pycache__/
-config.bat
+
+# env files
+.env*
+!.env.example
